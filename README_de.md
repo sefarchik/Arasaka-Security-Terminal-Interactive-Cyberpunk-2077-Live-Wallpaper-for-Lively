@@ -11,7 +11,7 @@ Ein flaches, rot-schwarzes Unternehmens-HUD, inspiriert von den Terminals große
 Deinstallation: `uninstall.bat`. Vorschau ohne Lively: `start.bat` (Edge-Kiosk-Modus, Alt+F4 zum Beenden).
 
 ## Was angezeigt wird
-Wetter (Open-Meteo, ohne Tastenbelegung), CPU-/GPU-/RAM-Auslastung mit Diagramm, Mediaplayer (Cover, Suchleiste, Zurück/Pause/Weiter, Equalizer: Bassbalken, Mitteltonlinie, Höhenmarkierungen), Kalender mit Tages-Countdown, Internetstatus/Ping/Geschwindigkeitstest, Weltzeituhren, Ereignisprotokoll.
+Wetter (Open-Meteo, ohne API-Schlüssel), CPU-/GPU-/RAM-Auslastung mit Diagramm, Mediaplayer (Cover, Suchleiste, Zurück/Pause/Weiter, Equalizer: Bassbalken, Mitteltonlinie, Höhenmarkierungen), Kalender mit Tages-Countdown, Internetstatus/Ping/Geschwindigkeitstest, Weltzeituhren, Ereignisprotokoll.
 Die Bereiche lassen sich einklappen (Kopfzeile anklicken) und verschieben. Klicken Sie auf das Logo in der Mitte, um die Anmeldeanimation erneut abzuspielen. F = Vollbild.
 
 ## Sprache
