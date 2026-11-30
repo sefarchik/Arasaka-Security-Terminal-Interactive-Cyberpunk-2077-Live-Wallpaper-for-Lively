@@ -4,7 +4,7 @@ Ein flaches, rot-schwarzes Konzern-HUD, inspiriert von den Terminals großer Sci
 
 ## Installation
 1. Archiv an einem beliebigen Ort entpacken.
-2. `install.bat` per Doppelklick ausführen. Das Skript kopiert die Dateien, richtet den Player-Helper für den Windows-Autostart ein (im Hintergrund, ohne Fenster) und installiert das Wallpaper in [Lively Wallpaper]([https://github.com](https://github.com/rocksdanister/lively)) (kostenlos).
+2. `install.bat` per Doppelklick ausführen. Das Skript kopiert die Dateien, richtet den Player-Helper für den Windows-Autostart ein (im Hintergrund, ohne Fenster) und installiert das Wallpaper in [Lively Wallpaper]([https://github.com](https://github.com/rocksdanister/lively) (kostenlos).
 3. Falls Lively nicht automatisch gefunden wird, zieh `ArasakaTerminal.zip` einfach direkt in das Lively-Fenster.
 4. Aktiviere in den Lively-Einstellungen die Mauseingabe für Hintergrundbilder (erforderlich, um die Panels anzuklicken).
 
